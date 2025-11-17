@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>📘 Tecnología en la Escuela - Proyecto 3° C</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f2f6ff;
+      color: #111;
+    }
+
+    header {
+      background-color: #001b3f;
+      color: white;
+      padding: 40px 25px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: #ff0000;
+      text-shadow: 2px 2px #ffffff;
+    }
+
+    header h2 {
+      font-size: 22px;
+      color: white;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 10px 0;
+      margin: 0;
+      background-color: #00254d;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 8px 14px;
+      background-color: #b30000;
+      border-radius: 6px;
+      transition: background-color 0.3s;
+    }
+
+    nav ul li a:hover {
+      background-color: #ff0000;
+    }
+
+    section {
+      padding: 50px 25px;
+      border-bottom: 1px solid #ccc;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #001b3f;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      color: #b30000;
+    }
+
+    p, li {
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .image-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 20px;
+      justify-content: center;
+    }
+
+    .image-gallery img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+      border: 3px solid #b30000;
+    }
+
+    button {
+      background-color: #001b3f;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #b30000;
+    }
+
+    footer {
+      background-color: #001b3f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .autoras {
+      margin-top: 40px;
+      font-weight: bold;
+      font-size: 16px;
+      color: #b30000;
+    }
+
+    @media screen and (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .image-gallery {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>💻 La Tecnología en la Escuela</h1>
+    <h2>Un nuevo camino hacia el aprendizaje digital</h2>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#influencia">Influencia</a></li>
+      <li><a href="#causas">Soluciones</a></li>
+      <li><a href="#juegos">Mini Juegos</a></li>
+    </ul>
+  </nav>
+
+  <section id="inicio">
+    <h2>La tecnología en la educación actual</h2>
+    <p>
+      En los últimos años, la tecnología ha revolucionado la forma de enseñar y aprender en las escuelas de todo el mundo. Desde pizarras digitales hasta plataformas virtuales, la educación tradicional se ha transformado en una experiencia interactiva, dinámica y adaptada a las nuevas generaciones.
+    </p>
+    <p>
+      Gracias a herramientas como computadoras, tablets, internet y software educativo, los estudiantes pueden acceder a contenidos actualizados, realizar investigaciones en tiempo real y desarrollar habilidades digitales necesarias para su futuro profesional. Sin embargo, también es necesario reflexionar sobre los desafíos que trae esta transformación digital en el aula.
+    </p>
+
+    <div class="image-gallery">
+      <img src="expo cads 2025.jpeg" alt=>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjfPM4O2obo1JLUJCVmVDVwJRIqdkYB6pdo2eZc3FmtE_EFBRQjZHuxiprBFk1ej1u_wM&usqp=CAU" alt=>
+      <img src="data:image/jpeg;base64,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" alt=>
+    </div>
+  </section>
+
+  <section id="influencia">
+    <h2>¿Cómo influye la tecnología en la escuela?</h2>
+    <p>
+      La influencia de la tecnología en el ámbito escolar es profunda. Ha modificado tanto el rol del docente como el del estudiante, convirtiéndolos en facilitadores y protagonistas del aprendizaje, respectivamente.
+    </p>
+
+    <h3>✅ Aspectos Positivos</h3>
+    <ul>
+      <li>Facilita el acceso al conocimiento desde cualquier lugar.</li>
+      <li>Promueve la creatividad y el pensamiento crítico.</li>
+      <li>Permite personalizar el aprendizaje según el ritmo del estudiante.</li>
+      <li>Fomenta la colaboración a través de herramientas en línea.</li>
+    </ul>
+
+    <h3>⚠️ Aspectos Negativos</h3>
+    <ul>
+      <li>Puede generar distracción y bajo rendimiento si no se regula su uso.</li>
+      <li>La exposición excesiva a pantallas puede afectar la salud.</li>
+      <li>Algunos alumnos no tienen el mismo acceso a dispositivos o internet.</li>
+      <li>Falta de interacción humana en entornos completamente virtuales.</li>
+    </ul>
+
+    <div class="image-gallery">
+      <img src="compu.jpg" alt=>
+      <img src="compu mala.jpg" alt=>
+    </div>
+  </section>
+
+  <section id="causas">
+    <h2>Soluciones al mal uso</h2>
+    <p>
+      La necesidad de incorporar tecnología en la educación surge por múltiples causas: la evolución de la sociedad digital, la pandemia que obligó a adaptarse rápidamente, y el deseo de preparar a los jóvenes para un mundo cada vez más tecnológico.
+    </p>
+
+    <h3>🎯 Soluciones para un uso equilibrado:</h3>
+    <ul>
+      <li>Educar a docentes y alumnos sobre el uso responsable.</li>
+      <li>Combinar actividades digitales con espacios presenciales.</li>
+      <li>Fomentar pausas activas y cuidado de la salud visual.</li>
+      <li>Invertir en conectividad e inclusión tecnológica para todos.</li>
+    </ul>
+
+    <div class="image-gallery">
+    
+    </div>
+  </section>
+
+  <section id="juegos">
+    <h2>🎮 Mini Juegos Educativos</h2>
+    <p>
+      Estos juegos te ayudarán a aprender más sobre la tecnología y cómo utilizarla de forma segura y divertida. ¡Hacé clic y jugá!
+    </p>
+    <ul>
+      <li><a href="https://www.cerebriti.com/juegos-de-tecnologia" target="_blank"><button>Juegos de Tecnología - Cerebriti</button></a></li>
+      <li><a href="https://www.educaplay.com/recursos-educativos/tecnologia/" target="_blank"><button>Educaplay: TIC y Educación</button></a></li>
+      <li><a href="https://learningapps.org/index.php?category=0&subcategory=tecnologia" target="_blank"><button>LearningApps: Actividades sobre Tecnología</button></a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Trabajo realizado por las alumnas de 3° C: Distefano Pia, Redondo Clara y Pita Magdalena.</p>
+  </footer>
+
+</body>
+</html>

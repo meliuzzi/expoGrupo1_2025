@@ -1,0 +1,171 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body y fuentes */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0a1a2f; /* azul oscuro */
+  color: white;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  background-color: #001f3f;
+  border-bottom: 4px solid #ff4d4d; /* rojo */
+  border-radius: 10px;
+  margin-bottom: 30px;
+  padding: 20px;
+}
+
+.logo-titulo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.logo-titulo h1 {
+  font-size: 2.8rem;
+  margin-bottom: 5px;
+}
+
+.lema {
+  color: #ff4d4d;
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+/* Main */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Secciones */
+section {
+  background-color: #112244;
+  border-radius: 10px;
+  padding: 30px 20px;
+  margin-bottom: 30px;
+}
+
+section h2 {
+  color: #ff4d4d;
+  margin-bottom: 20px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+/* Introducción */
+.introduccion p {
+  font-size: 1.2rem;
+  text-align: justify;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Ejemplos */
+.ejemplos {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Cada ejemplo */
+.ejemplo-item {
+  display: flex;
+  background-color: #0c1633;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+.ejemplo-item:hover {
+  transform: scale(1.03);
+}
+
+.ejemplo-item img {
+  width: 300px;
+  object-fit: cover;
+}
+
+.ejemplo-item div {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ejemplo-item h3 {
+  color: #ff4d4d;
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.ejemplo-item p {
+  font-size: 1rem;
+  color: #ddd;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .ejemplo-item {
+    flex-direction: column;
+  }
+
+  .ejemplo-item img {
+    width: 100%;
+    height: auto;
+  }
+
+  .logo-titulo {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .logo {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+  }
+
+  .introduccion p {
+    font-size: 1rem;
+  }
+
+  .ejemplo-item h3 {
+    font-size: 1.2rem;
+  }
+}
